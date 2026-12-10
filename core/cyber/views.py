@@ -8,6 +8,6 @@ class ServiceViewset(viewsets.ModelViewSet):
     queryset = Service.objects.all()
     serializer_class = ServiceSerializer
 
-class TrasactionViewset(viewsets.ModelViewSet):
-    queryset = Transaction.objects.all
+class TransactionViewset(viewsets.ModelViewSet):
+    queryset = Transaction.objects.all()
     serializer_class = TransactionSerializer
