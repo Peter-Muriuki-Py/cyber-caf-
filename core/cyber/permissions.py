@@ -1,8 +1,6 @@
 from rest_framework.permissions import BasePermission
-
 class IsOwnerOrReadOnly(BasePermission):
-    def has_object_permission(self, request, view, obj):
-        if request.method in ('GET', 'HEAD', 'OPTIONS',):
-            return True
-        
-        return request.user.is_staff
+    def has_permission(self, request, view):
+        if request.method in ('GET', 'HEAD', 'OPTIONS'):
+            return True  # attendants can view
+        return request.user.is_staff  # only owners (marked staff) can create/edit/delete

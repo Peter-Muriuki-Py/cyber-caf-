@@ -53,8 +53,8 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-COR_ALLOWED_ORIGIN = [
-    "http://localhost:5173"  #VITE port
+CORS_ALLOWED_ORIGINS = [
+    "http://localhost:5173", #VITE port
 ]
 
 ROOT_URLCONF = 'core.urls'
