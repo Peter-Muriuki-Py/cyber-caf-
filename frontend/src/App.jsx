@@ -14,13 +14,11 @@ function App() {
   <BrowserRouter>
   <Routes>
     <Route path="/" element={<Login />} />
-    
       <Route path ='/dashboard' element = {
         <ProtectedRoute>
         <Dashboard />
         </ProtectedRoute>
         }/>
-    
   </Routes>
   </BrowserRouter>
   );
