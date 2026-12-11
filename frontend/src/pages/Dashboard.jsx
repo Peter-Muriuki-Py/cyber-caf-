@@ -15,7 +15,7 @@ function Dashboard() {
             <h2>Recent transactions</h2>
             <ul>
                 {transactions.map(t =>(
-                    <li key={t.id}>{t.service} - ksh.{t.amount} (t.payment_method)</li>
+                    <li key={t.id}>{t.service} - ksh.{t.amount} {t.payment_method} {t.mpesa_code} {t.timestamp} {t.user}</li>
                 ))}
             </ul>
         </div>
