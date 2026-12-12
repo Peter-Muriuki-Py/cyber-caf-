@@ -22,5 +22,5 @@ function Dashboard() {
         
     );
 }
-console.log(localStorage.getItem('access_token'))
+
 export default Dashboard
